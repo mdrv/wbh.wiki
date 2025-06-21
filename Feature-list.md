@@ -1,3 +1,5 @@
+**Note:** _This list is generated on 2025-06-21._
+
 -   Arrow functions `arrowFunction`
 -   AVIF image format `avif`
 -   Crypto.randomUUID() `cryptoRandomUUID`
@@ -56,4 +58,4 @@
 -   Web Animations API `webAnimations`
 -   WebSocket API `webSockets`
 
-Generated on 2025-06-21
+More features will be coming in the next release (`v260`).
