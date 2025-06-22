@@ -91,7 +91,7 @@ As of `v257`, only two features need asynchronous check:
 
 ## Why is *\*this\** feature not implemented yet?
 
-We strive to make this project as modular and lightweight as possible. Since there are still many browser features not covered by this project, we will focus on that first while keeping the bundle size minimal.
+We strive to make this project as modular and lightweight as possible. Since there are still many browser features not covered by this project, we will focus on that first while keeping the bundle size at minimum.
 
 # 💻 Development
 
@@ -118,6 +118,25 @@ You can mention the project name (`WBH` / `@mdrv/wbh`) with [hyperlink to the re
 Yes, however, every modification of this library is entitled to covered with the same license (GPL-3.0). Any attempt to transform or modify this library into a closed-source projects are not allowed.
 
 This [TLDRLegal page](https://www.tldrlegal.com/license/gnu-general-public-license-v3-gpl-3) by FOSSA explains concisely about the GPL-3.0 license.
+
+## Why is *\*this\** version I’m using deprecated/removed?
+
+To achieve rapid development and minimize time spent, every major release will only keep (and deprecate) the preceding version and remove the older ones. Here is a breakdown:
+
+-   `v257.x.x`:
+    -   `@mdrv/wbh` → v257 (_latest_)
+    -   `@mdrv/wbh/v257` → v257 (_latest_)
+-   `v260.x.x`:
+    -   `@mdrv/wbh` → v260 (_latest_
+    -   `@mdrv/wbh/v260` → v260 (_latest_)
+    -   `@mdrv/wbh/v257` → v257 (_deprecated_)
+-   `v264.x.x`:
+    -   `@mdrv/wbh` → v264 (_latest_)
+    -   `@mdrv/wbh/v264` → v264 (_latest_)
+    -   `@mdrv/wbh/v260` → v260 (_deprecated_)
+    -   🗑️ v257 (_removed_)
+
+To make sure you don’t get impacted by API changes on newer releases, please add a subpath on every import code by specifying the 3-digit major version of this project.
 
 # ❓ Others
 
