@@ -1,3 +1,5 @@
-Welcome to the wbh wiki!
+Welcome to the WBH wiki!
 
-You can check out [list of features](feature-list) right away.
+To know which feature you can check, read [list of features](feature-list) right away.
+
+If there is any question, check out [Questions & Answers](Q&A).
