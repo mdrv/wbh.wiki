@@ -1,4 +1,4 @@
-Welcome to the WBH wiki!
+<h1 align="center">WBH Wiki</h1>
 
 To know which feature you can check, read [list of features](feature-list) right away.
 
